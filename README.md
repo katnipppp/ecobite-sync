@@ -5,7 +5,7 @@ Real-time kitchen companion for a dorm floor. Scan what is about to turn, cook i
 
 The demo is set in Bursley, floor 3 — North Campus. You are Kavitha. The shelf is already in trouble.
 
-I worked on: UI/UX design for web development and I led product direction.
+Linda worked on: UI/UX design for web development and I led product direction.
 
 ## Run it
 
