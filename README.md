@@ -1,4 +1,5 @@
-# EcoBite **Winner, Sustainability Track, MHacks 2026.** Built by Kavitha Gowda, Linda Cao, and Isabella Martinez.
+# EcoBite 
+**Winner, Sustainability Track, MHacks 2026.** Built by Kavitha Gowda, Linda Cao, and Isabella Martinez.
 
 Real-time kitchen companion for a dorm floor. Scan what is about to turn, cook it with a hands-free voice coach, and put the rest on a live neighborhood board before it hits the trash.
 
